@@ -3,17 +3,15 @@
 ## Go to an environment 
 * Click the [link to AWS](https://console.aws.amazon.com/cloud9/home?region=us-east-1#).
 
-
 <screenshot><br>
 
 * Login with the following account: <br>
 Root user email address: ###@gmail.com <br>
 Passwords: #####<br>
 
-<screenshot><br>
+<screenshot will be there> 
 
 * Use 130 environment on AWS 
-
 
 ## Start the server
 
