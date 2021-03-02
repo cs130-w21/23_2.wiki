@@ -4,12 +4,12 @@
 * Click the [link to AWS](https://console.aws.amazon.com/cloud9/home?region=us-east-1#).
 
 
-<사진>
+<screenshot>
 * Login with the following account: <br>
 Root user email address: ###@gmail.com <br>
 Passwords: #####
 
-<사진>
+<screenshot>
 * Use 130 environment on AWS 
 
 
@@ -22,7 +22,7 @@ Passwords: #####
 `ec2-user:~/environment/23_2 $ rails s`
 
 * Click the following button to pop out into new window:
-<사진>
+<screenshot>
 
 If you encounter any issue with connecting to the server, type the following command:
 
