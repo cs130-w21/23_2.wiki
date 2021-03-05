@@ -65,7 +65,7 @@ After 30 minutes (default) <br>
 
 * Otherwise, you should see the following sign up page:
 
-![](https://drive.google.com/drive/folders/1SKumq2Z51nMUgSo32NX6hVmDeS7GePJr/pic1.png)
+![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic3.png)
 
 
 # How to use your application
