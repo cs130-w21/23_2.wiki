@@ -49,6 +49,7 @@ After 30 minutes (default) <br>
 
 
 * Use the file explorer on the left of the page to navigate to  /23_2/app/assets/javascript and manually create a folder called _channels_ there (Note that this is because git does not allow the additional of an empty folder, but our application requires one.)
+![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic1.png)
 
 ## Start the server
 
@@ -59,7 +60,7 @@ After 30 minutes (default) <br>
 `ec2-user:~/environment/23_2 $ rails server`
 
 * Click the following button to pop out into new window:
-<screenshot>
+![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic2.png)
 
 * If you get a red page stating "require_tree argument must be a directory", use the file explorer on the left of the page to navigate to /23_2/app/assets/javascripts and create a folder called channels.
 
