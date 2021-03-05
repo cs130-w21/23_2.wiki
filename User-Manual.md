@@ -1,41 +1,76 @@
 # Set Up
 
+For set-up, you can also refer [here](https://github.com/cs130-w21/23_2#build-and-deploy-instructions) under **Build and Deploy Instructions**
+
 ## Go to an environment 
+* You will need an Amazon AWS account to build and deploy the application.
+
 * Click the [link to AWS](https://console.aws.amazon.com/cloud9/home?region=us-east-1#).
 
-<screenshot><br>
+* Sign in to your AWS account and navigate to the Cloud9 service.
 
-* Login with the following account: <br>
-Root user email address: ###@gmail.com <br>
-Passwords: #####<br>
+* Create your own environment by navigating AWS Cloud9 -> Your environments -> Create environment.
 
-<screenshot will be there> 
+* Fill in your environment name and description and complete creating an environment with following options:
 
-* Use 130 environment on AWS 
+> * Environment type <br>
+Create a new EC2 instance for environment (direct access) <br>
+> * Instance type <br>
+t2.micro (1 GiB RAM + 1 vCPU) <br>
+> * Platform <br>
+Amazon Linux 2 (recommended) <br>
+> * Cost-saving Setting <br>
+After 30 minutes (default) <br>
+
+* Once you complete the above steps, the environment should be created and you should be in an online IDE with a terminal near the bottom of the page.
+
+
+
+
+
+## Pre-requisites
+
+* In the bash terminal, you need to clone the repository: <br>
+`git clone https://github.com/cs130-w21/23_2.git` 
+
+* Then, you need to install several packages and create the database. In the bash terminal, type the following commands: (while installing, type y for confirmation)<br><br>
+`rvm install "ruby-2.3.0"` <br>
+`gem update --system 3.0.9` <br>
+`gem install bundler -v "2.2.12"`<br><br>
+`cd 23_2` <br>
+`sudo yum install -y openssl-devel`<br>
+`sudo yum install postgresql-devel`<br>
+`bundle config build.puma --with-cflags="-Wno-error=implicit-function-declaration"`<br>
+`sudo yum install libpq-dev`<br>
+`bundle install`<br><br>
+`rails db:drop`<br>
+`rails db:create`<br>
+`rails db:migrate`<br><br>
+ Note that <br>
+`db:drop` - will drop database. <br>
+`db:create` - will create database (host/db/password will be taken from config/database.yml) <br>
+`db:migrate` - will run existing migrations from directory (db/migration/.rb)*. <br>
+
+
+* Use the file explorer on the left of the page to navigate to  /23_2/app/assets/javascript and manually create a folder called _channels_ there (Note that this is because git does not allow the additional of an empty folder, but our application requires one.)
 
 ## Start the server
 
-* Before starting the server, move to the correct directory:<br>
-`ec2-user:~/environment $ cd 23_2`
+* Before starting the server, make sure that if you are in the correct directory:<br>
+`ec2-user:~/environment $ cd ~/23_2`
 
 * Start the server:<br>
-`ec2-user:~/environment/23_2 $ rails s`
+`ec2-user:~/environment/23_2 $ rails server`
 
 * Click the following button to pop out into new window:
 <screenshot>
 
-If you encounter any issue with connecting to the server, type the following command:
+* If you get a red page stating "require_tree argument must be a directory", use the file explorer on the left of the page to navigate to /23_2/app/assets/javascripts and create a folder called channels.
 
-`ec2-user:~/environment $ rails db:drop` <br>
-`ec2-user:~/environment $ rails db:create` <br>
-`ec2-user:~/environment $ rails db:migrate` <br>
+* Otherwise, you should see the following sign up page:
 
-The above commands delete all db information on application(e.g. accounts, posts, etc) and create a new db. <br>
 
-Note that <br>
-`db:drop` - will drop database. <br>
-`db:create` - will create database (host/db/password will be taken from config/database.yml) <br>
-`db:migrate` - will run existing migrations from directory (db/migration/.rb)*. <br>
+<사진>
 
 
 # How to use your application
