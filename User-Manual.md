@@ -54,7 +54,7 @@ After 30 minutes (default) <br>
 ## Start the server
 
 * Before starting the server, make sure that if you are in the correct directory:<br>
-`ec2-user:~/environment $ cd ~/23_2`
+`ec2-user:~/environment $ cd 23_2`
 
 * Start the server:<br>
 `ec2-user:~/environment/23_2 $ rails server`
