@@ -48,7 +48,7 @@ After 30 minutes (default) <br>
 `db:migrate` - will run existing migrations from directory (db/migration/.rb)*. <br>
 
 
-* Use the file explorer on the left of the page to navigate to  /23_2/app/assets/javascript and manually create a folder called _channels_ there (Note that this is because git does not allow the additional of an empty folder, but our application requires one.)
+* Use the file explorer on the left of the page to navigate to  /23_2/app/assets/javascript and manually create a folder called _channels_ there (Note that this is because git does not allow the additional of an empty folder, but our application requires one.)<br>
 ![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic1.png)
 
 ## Start the server
@@ -59,13 +59,12 @@ After 30 minutes (default) <br>
 * Start the server:<br>
 `ec2-user:~/environment/23_2 $ rails server`
 
-* Click the following button to pop out into new window:
+* Click the following button to pop out into new window:<br>
 ![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic2.png)
 
 * If you get a red page stating "require_tree argument must be a directory", use the file explorer on the left of the page to navigate to /23_2/app/assets/javascripts and create a folder called channels.
 
-* Otherwise, you should see the following sign up page:
-
+* Otherwise, you should see the following sign up page:<br>
 ![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic3.png)
 
 
