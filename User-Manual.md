@@ -24,10 +24,6 @@ After 30 minutes (default) <br>
 
 * Once you complete the above steps, the environment should be created and you should be in an online IDE with a terminal near the bottom of the page.
 
-
-
-
-
 ## Pre-requisites
 
 * In the bash terminal, you need to clone the repository: <br>
@@ -69,8 +65,7 @@ After 30 minutes (default) <br>
 
 * Otherwise, you should see the following sign up page:
 
-
-<사진>
+![](https://drive.google.com/drive/folders/1SKumq2Z51nMUgSo32NX6hVmDeS7GePJr/pic1.png)
 
 
 # How to use your application
