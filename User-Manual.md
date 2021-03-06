@@ -36,6 +36,7 @@ After 30 minutes (default) <br>
 `cd 23_2` <br>
 `sudo yum install -y openssl-devel`<br>
 `sudo yum install postgresql-devel`<br>
+`sudo yum install ImageMagick`<br>
 `bundle config build.puma --with-cflags="-Wno-error=implicit-function-declaration"`<br>
 `sudo yum install libpq-dev`<br>
 `bundle install`<br><br>
@@ -49,7 +50,7 @@ After 30 minutes (default) <br>
 
 
 * Use the file explorer on the left of the page to navigate to  /23_2/app/assets/javascript and manually create a folder called _channels_ there (Note that this is because git does not allow the additional of an empty folder, but our application requires one.)<br>
-![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic1.png)
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic1.png" width="500">
 
 ## Start the server
 
@@ -60,14 +61,36 @@ After 30 minutes (default) <br>
 `ec2-user:~/environment/23_2 $ rails server`
 
 * Click the following button to pop out into new window:<br>
-![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic2.png)
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic2.png" width="750">
 
 * If you get a red page stating "require_tree argument must be a directory", use the file explorer on the left of the page to navigate to /23_2/app/assets/javascripts and create a folder called channels.
 
 * Otherwise, you should see the following sign up page:<br>
-![](https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic3.png)
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic3.png" width="750">
+
+# How to use the application
+
+## Create an account 
+
+* Fill in your email and password, then you should be in pangaea page.
+
+## Create Profile
+
+* Click _Create Profile_ on the upper right of page
+
+* Fill in your profile as the following:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Create%20Profile.png" width="750"><br>
+Then you will see your profile:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/before_profile_change.png" width="750">
+
+## Edit Profile
+
+* Click _Profile_ on the upper right of page and click _Edit Profile_<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/edit_profile_revised.png" width="750">
+
+* Update your file as you wish. Suppose you changed your profile picture, then after the change:
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/after_profile_change.png" width="750">
+
+## Create Post (Group chat)
 
 
-# How to use your application
-
-..will be continued
