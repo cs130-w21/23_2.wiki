@@ -1,4 +1,4 @@
-# Set Up
+# Set up
 
 For set-up, you can also refer [here](https://github.com/cs130-w21/23_2#build-and-deploy-instructions) under **Build and Deploy Instructions**
 
