@@ -75,6 +75,7 @@ lampjang@gmail.com <br>
 TempPassword!@ <br>
 
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/aws_environment.png" width="750"><br>
+The above environment is already fully set up. With this account, please follow the above step from **Start the server** part.<br>
 
 # How to use the application
 
