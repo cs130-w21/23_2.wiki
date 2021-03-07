@@ -148,7 +148,7 @@ From 13-year-old to 100-year-old <br><br>
 
 ## Group Message
 
-* Once you are in the group, you can talk group members by using group message. Suppose that there are total 6 people in the group:
+* Once you are in the group, you can talk to group members by using group message. Suppose that there are total 6 people in the group:
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/group_message.png" width="750"><br>
 
 
