@@ -68,6 +68,14 @@ After 30 minutes (default) <br>
 * Otherwise, you should see the following sign up page:<br>
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/pic3.png" width="750">
 
+* **NOTE)** If you encounter any critical issue during the set up so that you cannot run the server, please use the following AWS account:<br>
+> * ID <br>
+lampjang@gmail.com <br>
+> * Password <br>
+TempPassword!@ <br>
+
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/aws_environment.png" width="750"><br>
+
 # How to use the application
 
 ## Create an account 
@@ -76,7 +84,7 @@ After 30 minutes (default) <br>
 
 ## Create Profile
 
-* Click _Create Profile_ on the upper right of page
+* Click _Create Profile_ on the upper right of page.
 
 * Fill in your profile as the following:<br>
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Create%20Profile.png" width="750"><br>
@@ -85,12 +93,63 @@ Then you will see your profile:<br>
 
 ## Edit Profile
 
-* Click _Profile_ on the upper right of page and click _Edit Profile_<br>
+* Click _Profile_ on the upper right of page and click _Edit Profile_.<br>
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/edit_profile_revised.png" width="750">
 
 * Update your file as you wish. Suppose you changed your profile picture, then after the change:
 <img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/after_profile_change.png" width="750">
 
 ## Create Post (Group chat)
+
+* To create post, click _Create Post_ on the upper right of page.<br>
+
+* Fill in your post information as the following:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Create%20Post.png" width="750"><br>
+
+Note that you can create constraints on your post:<br>
+> * Gender: <br>
+Only Male / Only Female / Does Not Matter <br>
+> * College Student: <br>
+Only Students At My College / Only College Students / Does Not Matter<br>
+> * Min/Max Age: <br>
+From 13-year-old to 100-year-old <br><br>
+
+* Once you created your post, you can check it by clicking _Groups_ on the upper right of page. <br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Post%20Check.png" width="750"><br><br>
+
+* If you click your group, you can see your post and who is participated in your group: <br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/group%20status.png" width="750"><br>
+
+## Search Post (Group)
+
+* For anyone to search your post, they can either use search filter on the left or search by keyword.<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Search%20Method.png" width="750"><br>
+
+* On the search filter, if you change the city from Gardena to Los Angeles:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Method1.png" width="750"><br>
+
+* You can search the post by keyword. If you type "CS130" in the search bar, only the posts related to CS130 show up:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Method2.png" width="750"><br>
+
+
+## Group Request
+
+* Once your searched the post(group) that you are interested in, you can request to join the group by clicking the _Request to Join_. 
+
+* Then a group administrator can accept/reject the request:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/Accept_reject.png" width="750"><br>
+
+
+* If your request is accepted, you should be in the group:<br>
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/accept_result.png" width="750"><br>
+
+* If your request is rejected by the administrator, you cannot join the group<br>
+
+## Group Message
+
+* Once you are in the group, you can talk group members by using group message. Suppose that there are total 6 people in the group:
+<img src="https://github.com/cs130-w21/23_2/blob/master/wiki_images/group_message.png" width="750"><br>
+
+
 
 
